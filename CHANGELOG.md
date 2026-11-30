@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - eruby: Use basic syntax highlighting on *.erb files.
 - nixmodules: helper keybinds to handle nix module paths and evaluating configured options
 - LazyGit: allow user configuration by swapping from variable to module option.
+- kerboscript: Added syntas highlighting for the kerboscript language
 
 ### Changed
 
