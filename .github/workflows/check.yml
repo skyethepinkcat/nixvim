@@ -49,6 +49,7 @@ jobs:
       - name: Build
         run: nix build .
   claude:
+    if: ${{ github.actor != 'dependabot[bot]' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
