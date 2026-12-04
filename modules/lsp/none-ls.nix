@@ -70,7 +70,11 @@ in
           };
         };
         formatting = {
-          biome.enable = true;
+          biome = {
+            enable = true;
+            settings.disabled_filetypes = [ "markdown" ];
+
+          };
           rubocop = {
             enable = true;
             package = null;
@@ -84,6 +88,14 @@ in
           nixfmt.enable = true;
           prettier = {
             enable = true;
+            settings = {
+              disabled_filetypes = [ "markdown" ];
+              extra_args = mkRaw ''
+                function(params)
+                  return { "--prose-wrap", "always", "--print-width", vim.bo.textwidth }
+                end
+              '';
+            };
             disableTsServerFormatter = true;
           };
         };
