@@ -21,7 +21,7 @@ updates:
           - "*"
   - package-ecosystem: "nix"
     directory: "/"
-    target-branch: "release-26.05"
+    target-branch: "release-26.11"
     schedule:
       interval: "weekly"
     assignees:
