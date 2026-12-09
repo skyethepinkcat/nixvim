@@ -6,7 +6,7 @@
     treefmt-nix.url = "github:numtide/treefmt-nix";
 
     skyepkgs = {
-      url = "github:skyethepinkcat/skyepkgs";
+      url = "github:skyethenixcat/skyepkgs";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

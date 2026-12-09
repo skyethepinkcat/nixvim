@@ -297,15 +297,15 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796055730,
-        "narHash": "sha256-3pDelIr/gEV2rNA+G8yGr0Foo8k/nGQO79Cgubd8xI8=",
-        "owner": "skyethepinkcat",
+        "lastModified": 1796831257,
+        "narHash": "sha256-g85y8tYNM/MRaYgwHnnku4ihvBLGhzoJ2iTIzHP2T0M=",
+        "owner": "skyethenixcat",
         "repo": "skyepkgs",
-        "rev": "8ac96a2315dacce90aa32a8e6eae88ffb9899dc1",
+        "rev": "a0a466595a16475500a469ac8c2f5ff3d0726d77",
         "type": "github"
       },
       "original": {
-        "owner": "skyethepinkcat",
+        "owner": "skyethenixcat",
         "repo": "skyepkgs",
         "type": "github"
       }
